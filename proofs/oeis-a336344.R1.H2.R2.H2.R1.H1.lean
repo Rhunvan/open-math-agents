@@ -59,7 +59,7 @@ theorem family34 (t : ℕ) : Witness (256*t + 546) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family114 (t : ℕ) : Witness (256*t + 370) := by
   apply of_words (k := 128*t + 181) (a := 2) (b := 11)
@@ -71,7 +71,7 @@ theorem family114 (t : ℕ) : Witness (256*t + 370) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family130 (t : ℕ) : Witness (256*t + 386) := by
   apply of_words (k := 128*t + 189) (a := 2) (b := 3)
@@ -83,7 +83,7 @@ theorem family130 (t : ℕ) : Witness (256*t + 386) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family146 (t : ℕ) : Witness (256*t + 658) := by
   apply of_words (k := 128*t + 325) (a := 2) (b := 2)
@@ -95,7 +95,7 @@ theorem family146 (t : ℕ) : Witness (256*t + 658) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family210 (t : ℕ) : Witness (256*t + 466) := by
   apply of_words (k := 128*t + 229) (a := 2) (b := 4)
@@ -107,7 +107,7 @@ theorem family210 (t : ℕ) : Witness (256*t + 466) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family226 (t : ℕ) : Witness (256*t + 738) := by
   apply of_words (k := 128*t + 365) (a := 2) (b := 2)
@@ -119,7 +119,7 @@ theorem family226 (t : ℕ) : Witness (256*t + 738) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family62 (t : ℕ) : Witness (256*t + 574) := by
   apply of_words (k := 128*t + 291) (a := 2) (b := 42)
@@ -131,7 +131,7 @@ theorem family62 (t : ℕ) : Witness (256*t + 574) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem family190 (t : ℕ) : Witness (256*t + 446) := by
   apply of_words (k := 128*t + 219) (a := 2) (b := 128)
@@ -143,7 +143,7 @@ theorem family190 (t : ℕ) : Witness (256*t + 446) := by
   · intro q hq; simp only [List.mem_cons, List.not_mem_nil, or_false] at hq; omega
   · apply Prod.ext <;> dsimp [value] <;> ring
   · apply Prod.ext <;> dsimp [value] <;> ring
-  · decide
+  · rfl
 
 theorem initial {n : ℕ}
     (h : n = 114 ∨ n = 130 ∨ n = 146 ∨ n = 190 ∨ n = 210 ∨ n = 226 ∨ n = 290 ∨ n = 318 ∨ n = 402 ∨ n = 482) : Witness n := by
